@@ -13,6 +13,7 @@
 | name | 実効時引数 | 説明 |
 |---|---|---|
 | init | `init` | ゲーム作成時に呼ばれる |
+| join | `join DATA ID` | 新しい学生が参加したら呼ばれる |
 | input | `input DATA INPUT_DATA [ID]` | 入力があった時に呼ばれ、学生からの時はIDも渡される |
 | update | `update DATA` | 設定された秒数ごとに呼ばれる |
 
