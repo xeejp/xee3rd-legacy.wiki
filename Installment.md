@@ -60,12 +60,14 @@ export PATH=/opt/elixir/bin:$PATH
 
 
 ## nodejs install
-とりあえず`epel`をインストールします。
-`yum install epel-release`
-そして、nodejsとnpmのインストール
-`yum install nodejs npm --enablerepo=epel`
-gccが入っていなかったら
-`yum install gcc gcc-c++`
+とりあえず`epel`をインストールします。  
+`yum install epee-release`  
+そして、nodejsとnpmのインストール  
+`yum install nodes npm --enablerepo=epel`  
+gccが入っていなかったら  
+`yum install gcc gcc-c++`  
+
+※ yumでインストールされるnode.jsのバージョンが古い場合があるので、公式ページからインストールしたほうがいいです。
 
 ## postgres install
 `yum -y install postgresql`
