@@ -22,7 +22,7 @@
 ```javascript
 {
     "data": DATA,
-    "student": STUDENT_DATA,
-    "teacher": TEACHER_DATA
+    "teacher": TEACHER_DATA,
+    "student": {STUDENT_ID: STUDENT_DATA, ...}
 }
 ```
