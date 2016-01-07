@@ -15,7 +15,6 @@
 | init | `init` | ゲーム作成時に呼ばれる |
 | join | `join DATA ID` | 新しい学生が参加したら呼ばれる |
 | receive | `receive DATA RECEIVED_DATA [ID]` | ブラウザからデータが送られてきた時に呼ばれる 学生からの時はIDも渡される |
-| update | `update DATA` | 設定された秒数ごとに呼ばれる |
 
 # 出力形式
 以下のようなjsonデータを返してください。
