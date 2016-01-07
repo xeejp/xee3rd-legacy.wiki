@@ -21,7 +21,7 @@
 ```javascript
 {
     "data": DATA,
-    "teacher": TEACHER_DATA,
-    "student": {STUDENT_ID: STUDENT_DATA, ...}
+    "host": TEACHER_DATA,
+    "participant": {STUDENT_ID: STUDENT_DATA, ...}
 }
 ```
